@@ -1,0 +1,39 @@
+﻿
+> finance-app@0.1.0 lint
+> eslint
+
+
+D:\antigravity\finance-app\src\app\admin\security\page.tsx
+  7:10  warning  'Switch' is defined but never used  @typescript-eslint/no-unused-vars
+  8:24  warning  'Key' is defined but never used     @typescript-eslint/no-unused-vars
+
+D:\antigravity\finance-app\src\app\admin\settings\page.tsx
+  9:10  warning  'Settings' is defined but never used  @typescript-eslint/no-unused-vars
+  9:20  warning  'Mail' is defined but never used      @typescript-eslint/no-unused-vars
+
+D:\antigravity\finance-app\src\app\dashboard\budgets\page.tsx
+  10:10  warning  'Progress' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  62:8   warning  React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+D:\antigravity\finance-app\src\app\dashboard\expenses\page.tsx
+  51:8  warning  React Hook useEffect has a missing dependency: 'fetchExpenses'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+D:\antigravity\finance-app\src\app\dashboard\goals\page.tsx
+  44:8  warning  React Hook useEffect has a missing dependency: 'fetchGoals'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+D:\antigravity\finance-app\src\app\page.tsx
+  69:95   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  91:52   error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  91:151  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+D:\antigravity\finance-app\src\components\ui\input.tsx
+  4:18  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+D:\antigravity\finance-app\src\components\ui\select.tsx
+  4:18  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+D:\antigravity\finance-app\src\lib\db.ts
+  72:29  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+Γ£û 14 problems (6 errors, 8 warnings)
+

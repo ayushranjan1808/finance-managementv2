@@ -1,0 +1,552 @@
+
+> finance-app@0.1.0 build
+> next build
+
+   ▲ Next.js 16.0.3 (Turbopack)
+   - Environments: .env.local, .env
+
+   Creating an optimized production build ...
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of D:\antigravity\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * D:\antigravity\finance-app\package-lock.json
+
+
+> Build error occurred
+Error: Turbopack build failed with 22 errors:
+./finance-app/src/app/api/auth/login/route.ts:14:7
+Ecmascript file had an error
+[0m [90m 12 |[39m [36mimport[39m jwt [36mfrom[39m [32m"jsonwebtoken"[39m[33m;[39m
+ [90m 13 |[39m
+[31m[1m>[22m[39m[90m 14 |[39m [36mconst[39m [33mJWT_SECRET[39m [33m=[39m process[33m.[39menv[33m.[39m[33mJWT_SECRET[39m [33m||[39m [32m"default_secret_key_change_me"[39m[33m;[39m
+ [90m    |[39m       [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 15 |[39m
+ [90m 16 |[39m [36mexport[39m [36masync[39m [36mfunction[39m [33mPOST[39m(req[33m:[39m [33mRequest[39m) {
+ [90m 17 |[39m     [36mtry[39m {[0m
+
+the name `JWT_SECRET` is defined multiple times
+
+
+./finance-app/src/app/api/auth/login/route.ts:8:10
+Ecmascript file had an error
+[0m [90m  6 |[39m
+ [90m  7 |[39m [36mconst[39m [33mJWT_SECRET[39m [33m=[39m process[33m.[39menv[33m.[39m[33mJWT_SECRET[39m [33m||[39m [32m"default_secret_key_change_me"[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m { [33mNextResponse[39m } [36mfrom[39m [32m"next/server"[39m[33m;[39m
+ [90m    |[39m          [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { connectDB } [36mfrom[39m [32m"@/lib/mongodb"[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m [33mUser[39m [36mfrom[39m [32m"@/models/User"[39m[33m;[39m
+ [90m 11 |[39m [36mimport[39m bcrypt [36mfrom[39m [32m"bcryptjs"[39m[33m;[39m[0m
+
+the name `NextResponse` is defined multiple times
+
+
+./finance-app/src/app/api/auth/login/route.ts:10:8
+Ecmascript file had an error
+[0m [90m  8 |[39m [36mimport[39m { [33mNextResponse[39m } [36mfrom[39m [32m"next/server"[39m[33m;[39m
+ [90m  9 |[39m [36mimport[39m { connectDB } [36mfrom[39m [32m"@/lib/mongodb"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 10 |[39m [36mimport[39m [33mUser[39m [36mfrom[39m [32m"@/models/User"[39m[33m;[39m
+ [90m    |[39m        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 11 |[39m [36mimport[39m bcrypt [36mfrom[39m [32m"bcryptjs"[39m[33m;[39m
+ [90m 12 |[39m [36mimport[39m jwt [36mfrom[39m [32m"jsonwebtoken"[39m[33m;[39m
+ [90m 13 |[39m[0m
+
+the name `User` is defined multiple times
+
+
+./finance-app/src/app/api/auth/login/route.ts:11:8
+Ecmascript file had an error
+[0m [90m  9 |[39m [36mimport[39m { connectDB } [36mfrom[39m [32m"@/lib/mongodb"[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m [33mUser[39m [36mfrom[39m [32m"@/models/User"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m bcrypt [36mfrom[39m [32m"bcryptjs"[39m[33m;[39m
+ [90m    |[39m        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 12 |[39m [36mimport[39m jwt [36mfrom[39m [32m"jsonwebtoken"[39m[33m;[39m
+ [90m 13 |[39m
+ [90m 14 |[39m [36mconst[39m [33mJWT_SECRET[39m [33m=[39m process[33m.[39menv[33m.[39m[33mJWT_SECRET[39m [33m||[39m [32m"default_secret_key_change_me"[39m[33m;[39m[0m
+
+the name `bcrypt` is defined multiple times
+
+
+./finance-app/src/app/api/auth/login/route.ts:9:10
+Ecmascript file had an error
+[0m [90m  7 |[39m [36mconst[39m [33mJWT_SECRET[39m [33m=[39m process[33m.[39menv[33m.[39m[33mJWT_SECRET[39m [33m||[39m [32m"default_secret_key_change_me"[39m[33m;[39m
+ [90m  8 |[39m [36mimport[39m { [33mNextResponse[39m } [36mfrom[39m [32m"next/server"[39m[33m;[39m
+[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { connectDB } [36mfrom[39m [32m"@/lib/mongodb"[39m[33m;[39m
+ [90m    |[39m          [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 10 |[39m [36mimport[39m [33mUser[39m [36mfrom[39m [32m"@/models/User"[39m[33m;[39m
+ [90m 11 |[39m [36mimport[39m bcrypt [36mfrom[39m [32m"bcryptjs"[39m[33m;[39m
+ [90m 12 |[39m [36mimport[39m jwt [36mfrom[39m [32m"jsonwebtoken"[39m[33m;[39m[0m
+
+the name `connectDB` is defined multiple times
+
+
+./finance-app/src/app/api/auth/login/route.ts:12:8
+Ecmascript file had an error
+[0m [90m 10 |[39m [36mimport[39m [33mUser[39m [36mfrom[39m [32m"@/models/User"[39m[33m;[39m
+ [90m 11 |[39m [36mimport[39m bcrypt [36mfrom[39m [32m"bcryptjs"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m jwt [36mfrom[39m [32m"jsonwebtoken"[39m[33m;[39m
+ [90m    |[39m        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 13 |[39m
+ [90m 14 |[39m [36mconst[39m [33mJWT_SECRET[39m [33m=[39m process[33m.[39menv[33m.[39m[33mJWT_SECRET[39m [33m||[39m [32m"default_secret_key_change_me"[39m[33m;[39m
+ [90m 15 |[39m[0m
+
+the name `jwt` is defined multiple times
+
+
+./finance-app/node_modules/mongoose/lib/mongoose.js:42:31
+Module not found: Can't resolve 'async_hooks'
+[0m [90m 40 |[39m [36mconst[39m objectIdHexRegexp [33m=[39m [35m/^[0-9A-Fa-f]{24}$/[39m[33m;[39m
+ [90m 41 |[39m
+[31m[1m>[22m[39m[90m 42 |[39m [36mconst[39m { [33mAsyncLocalStorage[39m } [33m=[39m require([32m'async_hooks'[39m)[33m;[39m
+ [90m    |[39m                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 43 |[39m
+ [90m 44 |[39m [90m/**[39m
+ [90m 45 |[39m [90m * Mongoose constructor.[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongoose/lib/mongoose.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/client-side-encryption/mongocryptd_manager.js:39:27
+Module not found: Can't resolve 'child_process'
+[0m [90m 37 |[39m         [36mconst[39m cmdName [33m=[39m [36mthis[39m[33m.[39mspawnPath [33m||[39m [32m'mongocryptd'[39m[33m;[39m
+ [90m 38 |[39m         [90m// eslint-disable-next-line @typescript-eslint/no-require-imports[39m
+[31m[1m>[22m[39m[90m 39 |[39m         [36mconst[39m { spawn } [33m=[39m require([32m'child_process'[39m)[33m;[39m
+ [90m    |[39m                           [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 40 |[39m         [90m// Spawned with stdio: ignore and detached: true[39m
+ [90m 41 |[39m         [90m// to ensure child can outlive parent.[39m
+ [90m 42 |[39m         [36mthis[39m[33m.[39m_child [33m=[39m spawn(cmdName[33m,[39m [36mthis[39m[33m.[39mspawnArgs[33m,[39m {[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/mongocryptd_manager.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/cmap/auth/gssapi.js:6:13
+Module not found: Can't resolve 'dns'
+[0m [90m 4 |[39m exports[33m.[39mperformGSSAPICanonicalizeHostName [33m=[39m performGSSAPICanonicalizeHostName[33m;[39m
+ [90m 5 |[39m exports[33m.[39mresolveCname [33m=[39m resolveCname[33m;[39m
+[31m[1m>[22m[39m[90m 6 |[39m [36mconst[39m dns [33m=[39m require([32m"dns"[39m)[33m;[39m
+ [90m   |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 7 |[39m [36mconst[39m deps_1 [33m=[39m require([32m"../../deps"[39m)[33m;[39m
+ [90m 8 |[39m [36mconst[39m error_1 [33m=[39m require([32m"../../error"[39m)[33m;[39m
+ [90m 9 |[39m [36mconst[39m utils_1 [33m=[39m require([32m"../../utils"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/cmap/auth/gssapi.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/connection_string.js:6:13
+Module not found: Can't resolve 'dns'
+[0m [90m 4 |[39m exports[33m.[39mresolveSRVRecord [33m=[39m resolveSRVRecord[33m;[39m
+ [90m 5 |[39m exports[33m.[39mparseOptions [33m=[39m parseOptions[33m;[39m
+[31m[1m>[22m[39m[90m 6 |[39m [36mconst[39m dns [33m=[39m require([32m"dns"[39m)[33m;[39m
+ [90m   |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 7 |[39m [36mconst[39m mongodb_connection_string_url_1 [33m=[39m require([32m"mongodb-connection-string-url"[39m)[33m;[39m
+ [90m 8 |[39m [36mconst[39m url_1 [33m=[39m require([32m"url"[39m)[33m;[39m
+ [90m 9 |[39m [36mconst[39m mongo_credentials_1 [33m=[39m require([32m"./cmap/auth/mongo_credentials"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/connection_string.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/mongo_client.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/sdam/srv_polling.js:4:13
+Module not found: Can't resolve 'dns'
+[0m [90m 2 |[39m [33mObject[39m[33m.[39mdefineProperty(exports[33m,[39m [32m"__esModule"[39m[33m,[39m { value[33m:[39m [36mtrue[39m })[33m;[39m
+ [90m 3 |[39m exports[33m.[39m[33mSrvPoller[39m [33m=[39m exports[33m.[39m[33mSrvPollingEvent[39m [33m=[39m [36mvoid[39m [35m0[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mconst[39m dns [33m=[39m require([32m"dns"[39m)[33m;[39m
+ [90m   |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m [36mconst[39m timers_1 [33m=[39m require([32m"timers"[39m)[33m;[39m
+ [90m 6 |[39m [36mconst[39m error_1 [33m=[39m require([32m"../error"[39m)[33m;[39m
+ [90m 7 |[39m [36mconst[39m mongo_types_1 [33m=[39m require([32m"../mongo_types"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/sdam/srv_polling.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_machine_workflow.js:4:12
+Module not found: Can't resolve 'fs'
+[0m [90m 2 |[39m [33mObject[39m[33m.[39mdefineProperty(exports[33m,[39m [32m"__esModule"[39m[33m,[39m { value[33m:[39m [36mtrue[39m })[33m;[39m
+ [90m 3 |[39m exports[33m.[39mcallback [33m=[39m [36mvoid[39m [35m0[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mconst[39m fs [33m=[39m require([32m"fs"[39m)[33m;[39m
+ [90m   |[39m            [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m [36mconst[39m error_1 [33m=[39m require([32m"../../../error"[39m)[33m;[39m
+ [90m 6 |[39m [90m/** Error for when the token is missing in the environment. */[39m
+ [90m 7 |[39m [36mconst[39m [33mTOKEN_MISSING_ERROR[39m [33m=[39m [32m'OIDC_TOKEN_FILE must be set in the environment.'[39m[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_machine_workflow.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/mongo_client_auth_providers.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/dashboard/profile/page.tsx [Client Component Browser]
+    ./finance-app/src/app/dashboard/profile/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/mongo_client.js:4:14
+Module not found: Can't resolve 'fs'
+[0m [90m 2 |[39m [33mObject[39m[33m.[39mdefineProperty(exports[33m,[39m [32m"__esModule"[39m[33m,[39m { value[33m:[39m [36mtrue[39m })[33m;[39m
+ [90m 3 |[39m exports[33m.[39m[33mMongoClient[39m [33m=[39m exports[33m.[39m[33mServerApiVersion[39m [33m=[39m [36mvoid[39m [35m0[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mconst[39m fs_1 [33m=[39m require([32m"fs"[39m)[33m;[39m
+ [90m   |[39m              [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m [36mconst[39m _1 [33m=[39m require([32m"."[39m)[33m;[39m
+ [90m 6 |[39m [36mconst[39m bson_1 [33m=[39m require([32m"./bson"[39m)[33m;[39m
+ [90m 7 |[39m [36mconst[39m change_stream_1 [33m=[39m require([32m"./change_stream"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/mongo_client.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/utils.js:54:14
+Module not found: Can't resolve 'fs'
+[0m [90m 52 |[39m exports[33m.[39mabortable [33m=[39m abortable[33m;[39m
+ [90m 53 |[39m [36mconst[39m crypto [33m=[39m require([32m"crypto"[39m)[33m;[39m
+[31m[1m>[22m[39m[90m 54 |[39m [36mconst[39m fs_1 [33m=[39m require([32m"fs"[39m)[33m;[39m
+ [90m    |[39m              [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 55 |[39m [36mconst[39m http [33m=[39m require([32m"http"[39m)[33m;[39m
+ [90m 56 |[39m [36mconst[39m timers_1 [33m=[39m require([32m"timers"[39m)[33m;[39m
+ [90m 57 |[39m [36mconst[39m url [33m=[39m require([32m"url"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/utils.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/change_stream.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/dashboard/profile/page.tsx [Client Component Browser]
+    ./finance-app/src/app/dashboard/profile/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/client-side-encryption/state_machine.js:4:12
+Module not found: Can't resolve 'fs/promises'
+[0m [90m 2 |[39m [33mObject[39m[33m.[39mdefineProperty(exports[33m,[39m [32m"__esModule"[39m[33m,[39m { value[33m:[39m [36mtrue[39m })[33m;[39m
+ [90m 3 |[39m exports[33m.[39m[33mStateMachine[39m [33m=[39m [36mvoid[39m [35m0[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mconst[39m fs [33m=[39m require([32m"fs/promises"[39m)[33m;[39m
+ [90m   |[39m            [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m [36mconst[39m net [33m=[39m require([32m"net"[39m)[33m;[39m
+ [90m 6 |[39m [36mconst[39m tls [33m=[39m require([32m"tls"[39m)[33m;[39m
+ [90m 7 |[39m [36mconst[39m bson_1 [33m=[39m require([32m"../bson"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/state_machine.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/k8s_machine_workflow.js:4:20
+Module not found: Can't resolve 'fs/promises'
+[0m [90m 2 |[39m [33mObject[39m[33m.[39mdefineProperty(exports[33m,[39m [32m"__esModule"[39m[33m,[39m { value[33m:[39m [36mtrue[39m })[33m;[39m
+ [90m 3 |[39m exports[33m.[39mcallback [33m=[39m [36mvoid[39m [35m0[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mconst[39m promises_1 [33m=[39m require([32m"fs/promises"[39m)[33m;[39m
+ [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m [90m/** The fallback file name */[39m
+ [90m 6 |[39m [36mconst[39m [33mFALLBACK_FILENAME[39m [33m=[39m [32m'/var/run/secrets/kubernetes.io/serviceaccount/token'[39m[33m;[39m
+ [90m 7 |[39m [90m/** The azure environment variable for the file name. */[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/k8s_machine_workflow.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/mongo_client_auth_providers.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/dashboard/profile/page.tsx [Client Component Browser]
+    ./finance-app/src/app/dashboard/profile/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js:5:13
+Module not found: Can't resolve 'net'
+[0m [90m 3 |[39m [33mObject[39m[33m.[39mdefineProperty(exports[33m,[39m [32m"__esModule"[39m[33m,[39m { value[33m:[39m [36mtrue[39m })[33m;[39m
+ [90m 4 |[39m exports[33m.[39m[33mAutoEncrypter[39m [33m=[39m exports[33m.[39m[33mAutoEncryptionLoggerLevel[39m [33m=[39m [36mvoid[39m [35m0[39m[33m;[39m
+[31m[1m>[22m[39m[90m 5 |[39m [36mconst[39m net [33m=[39m require([32m"net"[39m)[33m;[39m
+ [90m   |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 6 |[39m [36mconst[39m bson_1 [33m=[39m require([32m"../bson"[39m)[33m;[39m
+ [90m 7 |[39m [36mconst[39m constants_1 [33m=[39m require([32m"../constants"[39m)[33m;[39m
+ [90m 8 |[39m [36mconst[39m deps_1 [33m=[39m require([32m"../deps"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/client-side-encryption/state_machine.js:5:13
+Module not found: Can't resolve 'net'
+[0m [90m 3 |[39m exports[33m.[39m[33mStateMachine[39m [33m=[39m [36mvoid[39m [35m0[39m[33m;[39m
+ [90m 4 |[39m [36mconst[39m fs [33m=[39m require([32m"fs/promises"[39m)[33m;[39m
+[31m[1m>[22m[39m[90m 5 |[39m [36mconst[39m net [33m=[39m require([32m"net"[39m)[33m;[39m
+ [90m   |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 6 |[39m [36mconst[39m tls [33m=[39m require([32m"tls"[39m)[33m;[39m
+ [90m 7 |[39m [36mconst[39m bson_1 [33m=[39m require([32m"../bson"[39m)[33m;[39m
+ [90m 8 |[39m [36mconst[39m abstract_cursor_1 [33m=[39m require([32m"../cursor/abstract_cursor"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/state_machine.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/cmap/connect.js:9:13
+Module not found: Can't resolve 'net'
+[0m [90m  7 |[39m exports[33m.[39mprepareHandshakeDocument [33m=[39m prepareHandshakeDocument[33m;[39m
+ [90m  8 |[39m exports[33m.[39mmakeSocket [33m=[39m makeSocket[33m;[39m
+[31m[1m>[22m[39m[90m  9 |[39m [36mconst[39m net [33m=[39m require([32m"net"[39m)[33m;[39m
+ [90m    |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 10 |[39m [36mconst[39m tls [33m=[39m require([32m"tls"[39m)[33m;[39m
+ [90m 11 |[39m [36mconst[39m constants_1 [33m=[39m require([32m"../constants"[39m)[33m;[39m
+ [90m 12 |[39m [36mconst[39m deps_1 [33m=[39m require([32m"../deps"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/cmap/connect.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/sdam/monitor.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/connection_string.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/mongo_client.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/callback_workflow.js:4:20
+Module not found: Can't resolve 'timers/promises'
+[0m [90m 2 |[39m [33mObject[39m[33m.[39mdefineProperty(exports[33m,[39m [32m"__esModule"[39m[33m,[39m { value[33m:[39m [36mtrue[39m })[33m;[39m
+ [90m 3 |[39m exports[33m.[39m[33mCallbackWorkflow[39m [33m=[39m exports[33m.[39m[33mAUTOMATED_TIMEOUT_MS[39m [33m=[39m exports[33m.[39m[33mHUMAN_TIMEOUT_MS[39m [33m=[39m [36mvoid[39m [35m0[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mconst[39m promises_1 [33m=[39m require([32m"timers/promises"[39m)[33m;[39m
+ [90m   |[39m                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m [36mconst[39m error_1 [33m=[39m require([32m"../../../error"[39m)[33m;[39m
+ [90m 6 |[39m [36mconst[39m utils_1 [33m=[39m require([32m"../../../utils"[39m)[33m;[39m
+ [90m 7 |[39m [36mconst[39m command_builders_1 [33m=[39m require([32m"./command_builders"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/callback_workflow.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/human_callback_workflow.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/mongo_client_auth_providers.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/dashboard/profile/page.tsx [Client Component Browser]
+    ./finance-app/src/app/dashboard/profile/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/client-side-encryption/state_machine.js:6:13
+Module not found: Can't resolve 'tls'
+[0m [90m 4 |[39m [36mconst[39m fs [33m=[39m require([32m"fs/promises"[39m)[33m;[39m
+ [90m 5 |[39m [36mconst[39m net [33m=[39m require([32m"net"[39m)[33m;[39m
+[31m[1m>[22m[39m[90m 6 |[39m [36mconst[39m tls [33m=[39m require([32m"tls"[39m)[33m;[39m
+ [90m   |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 7 |[39m [36mconst[39m bson_1 [33m=[39m require([32m"../bson"[39m)[33m;[39m
+ [90m 8 |[39m [36mconst[39m abstract_cursor_1 [33m=[39m require([32m"../cursor/abstract_cursor"[39m)[33m;[39m
+ [90m 9 |[39m [36mconst[39m deps_1 [33m=[39m require([32m"../deps"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/state_machine.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/users/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./finance-app/node_modules/mongodb/lib/cmap/connect.js:10:13
+Module not found: Can't resolve 'tls'
+[0m [90m  8 |[39m exports[33m.[39mmakeSocket [33m=[39m makeSocket[33m;[39m
+ [90m  9 |[39m [36mconst[39m net [33m=[39m require([32m"net"[39m)[33m;[39m
+[31m[1m>[22m[39m[90m 10 |[39m [36mconst[39m tls [33m=[39m require([32m"tls"[39m)[33m;[39m
+ [90m    |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 11 |[39m [36mconst[39m constants_1 [33m=[39m require([32m"../constants"[39m)[33m;[39m
+ [90m 12 |[39m [36mconst[39m deps_1 [33m=[39m require([32m"../deps"[39m)[33m;[39m
+ [90m 13 |[39m [36mconst[39m error_1 [33m=[39m require([32m"../error"[39m)[33m;[39m[0m
+
+
+
+Import trace:
+  Client Component Browser:
+    ./finance-app/node_modules/mongodb/lib/cmap/connect.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/sdam/monitor.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/connection_string.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/mongo_client.js [Client Component Browser]
+    ./finance-app/node_modules/mongodb/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/lib/index.js [Client Component Browser]
+    ./finance-app/node_modules/mongoose/index.js [Client Component Browser]
+    ./finance-app/src/lib/mongodb.ts [Client Component Browser]
+    ./finance-app/src/lib/db.ts [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Client Component Browser]
+    ./finance-app/src/app/admin/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./finance-app/src/app/api/auth/login/route.ts:14:7)
+    at <unknown> (./finance-app/src/app/api/auth/login/route.ts:8:10)
+    at <unknown> (./finance-app/src/app/api/auth/login/route.ts:10:8)
+    at <unknown> (./finance-app/src/app/api/auth/login/route.ts:11:8)
+    at <unknown> (./finance-app/src/app/api/auth/login/route.ts:9:10)
+    at <unknown> (./finance-app/src/app/api/auth/login/route.ts:12:8)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
