@@ -1,6 +1,119 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
+# 📊 Personal Finance Management System (Next.js + MongoDB)
+
+A complete **personal finance management platform** built with **Next.js 16, TypeScript, MongoDB, Mongoose, JWT Auth**, and modern UI components.  
+The system provides secure user authentication, expense tracking, budgeting, goal planning, reports, AI chatbot assistance, and real-time financial insights with charts.
+
+---
+
+## 🚀 Features
+
+### 🔐 **User Authentication**
+- Secure user signup & login
+- JWT-based authentication
+- Protected API routes
+- User profile management
+
+### 💸 **Expense Management**
+- Add, update, delete, and view expenses
+- Auto-categorization support
+- Recent transactions table
+- Category-wise breakdown
+
+### 📅 **Budget Management**
+- Create monthly/weekly budgets
+- Track category-wise budget limits
+- Automatic validation & warnings
+
+### 🎯 **Financial Goals**
+- Set savings goals
+- Track progress visually
+- Edit and delete goals
+
+### 📈 **Advanced Dashboard with Charts**
+Built using **Recharts**:
+
+- **Monthly Expense Trend (Line Chart)**
+- **Category-wise Spending (Pie Chart)**
+- **Portfolio Growth / Savings Trend (Line Chart)**  
+  (Uses a projected monthly income to compute savings)
+
+### 🤖 **AI Chatbot (Gemini Powered)**
+- Helps users navigate the platform
+- Answers queries about expenses, budgets, goals
+- Provides financial suggestions
+- Uses MongoDB data insights
+
+### 🔍 **Reports & Analytics**
+- Expense summaries
+- Budget vs. Spending comparison
+- Goal progress overview
+
+---
+
+## 🛠️ Tech Stack
+
+### **Frontend**
+- Next.js 16 (App Router)
+- TypeScript
+- TailwindCSS
+- Recharts
+
+### **Backend**
+- Next.js API Routes
+- MongoDB + Mongoose
+- JWT Authentication
+- Secure server-side session validation
+
+### **AI**
+- Google Gemini API (Securely stored in `.env.local`)
+
+---
+
+## 📂 Project Structure
+
+src/
+├── app/
+│ ├── login/
+│ ├── signup/
+│ ├── dashboard/
+│ │ ├── budgets/
+│ │ ├── expenses/
+│ │ ├── goals/
+│ │ ├── reports/
+│ │ └── profile/
+│ ├── api/
+│ │ ├── auth/
+│ │ ├── expenses/
+│ │ ├── budgets/
+│ │ ├── goals/
+│ │ ├── transactions/
+│ │ └── user/
+│ └── layout.tsx
+│
+├── components/
+│ ├── dashboard/
+│ │ ├── DashboardCharts.tsx
+│ │ ├── PortfolioGrowthChart.tsx
+│ │ └── OverviewCards.tsx
+│ ├── chat/
+│ │ └── ChatWidget.tsx
+│ ├── transactions/
+│ └── ui/
+│
+├── lib/
+│ ├── mongodb.ts
+│ ├── db.ts
+│ └── utils.ts
+│
+├── models/
+│ ├── User.ts
+│ ├── Expense.ts
+│ ├── Budget.ts
+│ ├── Goal.ts
+│ └── Transaction.ts
 
 First, run the development server:
 
